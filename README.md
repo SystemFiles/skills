@@ -15,6 +15,7 @@ Each skill is a directory under `skills/<name>/` containing a `SKILL.md` (plus a
 | `issue-triage` | Turn a rough GitHub Issue into an agent-executable sealed body with `ready` + size labels (explicit invocation). Clarifying Q&A persists under `.issue-triage/` (gitignored) for resume. Ships `issue_ops` + validators, offline `evals/`, and `mock_gh` for script unit tests. |
 | `github-pr` | Create, update, view, comment on, or merge GitHub PRs and issues with jj + `gh`. Preflight script handles fork → upstream heads, existing-PR detection, and repo or owner-default templates. |
 | `bro` | Slash-command only (`/bro`): restate the last message plainly and concisely, without jargon. |
+| `handoff` | Slash-command only (`/handoff`): compact the conversation into a handoff doc under `~/.handoffs/<repo>/`, numbered per topic and shared by every worktree of the repo, and print its absolute path. Adapted from mattpocock/skills `handoff`. |
 | `jj-case-insensitive-clone-fix` | Diagnose and fix the `jj git clone` "Failed to update refs" error on case-insensitive filesystems (e.g. macOS APFS). |
 | `jj-worktree` | Isolated jj workspace per repo in scope, via `jj workspace` rather than git worktree. Use when asked to work in a worktree, or via `/jj-worktree`. |
 | `jj-worktree-cleanup` | Remove workspaces recorded by `jj-worktree` after the user confirms; work not yet pushed to a remote needs an explicit OK. Use when asked to delete those worktrees, or via `/jj-worktree-cleanup`. |
