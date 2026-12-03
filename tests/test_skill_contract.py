@@ -28,6 +28,7 @@ EXPECTED_SKILLS = {
     "jj-worktree-cleanup",
     "pr-feedback-qa",
     "research_codebase",
+    "resume",
     "sdd-qa",
     "sykesdev-design-system",
     "sync-upstream",

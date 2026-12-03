@@ -20,6 +20,7 @@ Each skill is a directory under `skills/<name>/` containing a `SKILL.md` (plus a
 | `jj-worktree` | Isolated jj workspace per repo in scope, via `jj workspace` rather than git worktree. Use when asked to work in a worktree, or via `/jj-worktree`. |
 | `jj-worktree-cleanup` | Remove workspaces recorded by `jj-worktree` after the user confirms; work not yet pushed to a remote needs an explicit OK. Use when asked to delete those worktrees, or via `/jj-worktree-cleanup`. |
 | `pr-feedback-qa` | Disposition PR or file-based review feedback one item at a time (Address / Skip / GitHub Issue), with resumable JSON sessions under `.scratch/pr-feedback-qa/` and a final decision table. |
+| `resume` | Slash-command only (`/resume`): continue from the newest `handoff` doc for the current repo (or a named topic or path), checking which MRs and workspaces changed since. Needs `handoff` installed alongside. |
 | `research_codebase` | Map how a codebase works today and save a dated, citation-backed report under `thoughts/`, using parallel sub-agents by default. |
 | `sdd-qa` | Ask SDD `docs/specs` clarification questions ONE-by-ONE and write decisions back to the questions file (explicit slash invocation). |
 | `sykesdev-design-system` | Apply the sykesdev Harbor Chart design system to app UI, pages, and fully self-contained single-file HTML documents. Ships tokens, a component + behavior layer, self-hosted fonts, the mark, a document starter, `bundle_html.py` (inline everything into one sendable file) and `render_check.py` (tmp screenshots for judging, not shipping). |
