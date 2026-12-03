@@ -26,6 +26,7 @@ EXPECTED_SKILLS = {
     "jj-case-insensitive-clone-fix",
     "jj-worktree",
     "jj-worktree-cleanup",
+    "polish",
     "pr-feedback-qa",
     "research_codebase",
     "resume",
