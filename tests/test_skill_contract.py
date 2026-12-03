@@ -23,6 +23,7 @@ EXPECTED_SKILLS = {
     "github-pr",
     "bro",
     "eli5-concrete",
+    "handoff",
     "jj-case-insensitive-clone-fix",
     "jj-worktree",
     "jj-worktree-cleanup",
