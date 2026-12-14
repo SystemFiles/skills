@@ -5,9 +5,10 @@ Handoffs live in ``$HANDOFF_HOME/<repo>/`` (default ``~/.handoffs``). Every jj
 workspace and git worktree of one repo shares the same folder, so a handoff
 written in a worktree can be resumed from the main checkout and vice versa.
 
-    handoff_path.py new <topic>      print the next free path for <topic>
-    handoff_path.py latest [topic]   print the newest handoff (exit 1 if none)
-    handoff_path.py list [topic]     print every handoff, newest first
+    handoff_path.py new <topic>         print the next free path for <topic>
+    handoff_path.py latest [topic]      print the newest handoff (exit 1 if none)
+    handoff_path.py list [topic]        print every handoff, newest first
+    handoff_path.py transcript [--dir]  print the newest session transcript path
 
 Every path printed is absolute.
 """
@@ -19,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+from collections.abc import Iterator
 from pathlib import Path
 
 SUFFIX_RE = re.compile(r"-(\d+)\.md$")
@@ -79,6 +81,48 @@ def next_path(folder: Path, topic: str) -> Path:
     return folder / f"handoff-{slug(topic)}-{max(used, default=0) + 1}.md"
 
 
+def project_slug(path: Path) -> str:
+    return re.sub(r"[^A-Za-z0-9]+", "-", str(path).lstrip("/")).strip("-")
+
+
+def transcript_dirs(cwd: Path) -> list[Path]:
+    home = Path.home()
+    roots: list[Path] = []
+    for candidate in (cwd, main_repo_root(cwd)):
+        resolved = candidate.resolve()
+        if resolved not in roots:
+            roots.append(resolved)
+    dirs: list[Path] = []
+    for root in roots:
+        key = project_slug(root)
+        dirs.append(home / ".cursor" / "projects" / key / "agent-transcripts")
+        dirs.append(home / ".claude" / "projects" / f"-{key}")
+    return dirs
+
+
+def iter_transcripts(directory: Path) -> Iterator[Path]:
+    if not directory.is_dir():
+        return
+    with os.scandir(directory) as entries:
+        for entry in entries:
+            if entry.name.endswith(".jsonl") and entry.is_file():
+                yield Path(entry.path)
+            elif entry.name != "subagents" and entry.is_dir():
+                with os.scandir(entry.path) as nested:
+                    for child in nested:
+                        if child.name.endswith(".jsonl") and child.is_file():
+                            yield Path(child.path)
+
+
+def latest_transcript(cwd: Path, explicit_dir: Path | None) -> Path | None:
+    search_dirs = [explicit_dir.expanduser().resolve()] if explicit_dir else transcript_dirs(cwd)
+    return max(
+        (p for directory in search_dirs for p in iter_transcripts(directory)),
+        key=lambda p: p.stat().st_mtime,
+        default=None,
+    )
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--repo", type=Path, default=Path.cwd(), help="path inside the repo")
@@ -86,9 +130,21 @@ def main(argv: list[str] | None = None) -> int:
     sub.add_parser("new").add_argument("topic")
     sub.add_parser("latest").add_argument("topic", nargs="?")
     sub.add_parser("list").add_argument("topic", nargs="?")
+    transcript_parser = sub.add_parser("transcript")
+    transcript_parser.add_argument("--dir", type=Path, help="explicit transcripts directory")
     args = parser.parse_args(argv)
 
-    folder = repo_dir(args.repo.resolve())
+    repo = args.repo.resolve()
+
+    if args.command == "transcript":
+        found_transcript = latest_transcript(repo, args.dir)
+        if not found_transcript:
+            print("no session transcript found", file=sys.stderr)
+            return 1
+        print(found_transcript)
+        return 0
+
+    folder = repo_dir(repo)
 
     if args.command == "new":
         folder.mkdir(parents=True, exist_ok=True)

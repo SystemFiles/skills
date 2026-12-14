@@ -38,6 +38,18 @@ instead of copying them. Use these sections, and drop any that would be
 empty:
 
 - **Goal**: what the workstream is for, in one or two sentences.
+- **Session transcript**: an `@`-reference to the current session's chat
+  transcript (`@<absolute-path>`), so the next agent can inspect full history
+  if needed. Find it with:
+
+  ```bash
+  python3 <path-to-this-skill>/scripts/handoff_path.py transcript [--dir <agent-transcripts-dir>]
+  ```
+
+  Pass `--dir` if your runtime context gives the `agent-transcripts` folder
+  path directly; otherwise omit it to auto-detect for this repo/workspace.
+- **Tickets**: each Jira, GitHub, or GitLab ticket/issue in scope — key or
+  number, title, URL, current status, and what is left on it.
 - **Where things stand**: what is done, what is in progress, what is
   verified and how.
 - **Next action**: the single next thing to do. If the user passed
@@ -50,8 +62,11 @@ empty:
   specs and reports the next session should keep current.
 - **Decisions**: what was decided and why, one line each, so the next
   session does not reopen them.
-- **Open questions** and **gotchas**: anything the next session should ask
-  the user, or would trip over.
+- **Gotchas and fixes**: issues hit during this session and how each was
+  fixed (symptom → root cause → fix/workaround), so the next agent knows
+  ahead of time and can apply the same fix if it hits them again.
+- **Open questions**: anything the next session should ask the user or
+  resolve before proceeding.
 - **Suggested skills**: which skills the next agent should load.
 
 Redact secrets, tokens, passwords and personal data.
