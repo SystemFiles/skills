@@ -6,27 +6,27 @@
       "source_url": "https://github.com/sickn33/agentic-awesome-skills",
       "path": "skills/clean-code",
       "ref": null,
-      "commit": "2c1b87b3dadfb3812e0b2b2f3d61d88e0a066b72",
+      "commit": "19b10d1eb11b1c6927b80284c4c8947eb51b43c5",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:07:07.215359+00:00"
+      "synced_at": "2026-12-17T12:55:21.476291+00:00"
     },
     "code-review": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/code-review",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:48.134674+00:00"
+      "synced_at": "2026-12-17T12:55:00.027131+00:00"
     },
     "codebase-design": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/codebase-design",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:48.550511+00:00"
+      "synced_at": "2026-12-17T12:55:00.790736+00:00"
     },
     "documentation": {
       "repo": "anthropics/knowledge-work-plugins",
@@ -42,72 +42,72 @@
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/domain-modeling",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:48.956319+00:00"
+      "synced_at": "2026-12-17T12:55:01.380388+00:00"
     },
     "eli5": {
       "repo": "anthropics/claude-plugins-community",
       "source_url": "https://github.com/anthropics/claude-plugins-community",
       "path": "eli5/skills/eli5",
       "ref": null,
-      "commit": "0e5d6c4c598f7e2d8d8086874e07964b1c49fde8",
+      "commit": "d384e89be45cda3353221d11b877b9b2c869d7b6",
       "license": "Apache-2.0",
-      "synced_at": "2026-12-08T18:12:29.686944+00:00"
+      "synced_at": "2026-12-17T12:55:24.679697+00:00"
     },
     "grill-me": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/productivity/grill-me",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:49.361545+00:00"
+      "synced_at": "2026-12-17T12:55:01.952250+00:00"
     },
     "grill-with-docs": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/grill-with-docs",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:49.784272+00:00"
+      "synced_at": "2026-12-17T12:55:02.543692+00:00"
     },
     "grilling": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/productivity/grilling",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:50.227499+00:00"
+      "synced_at": "2026-12-17T12:55:03.100486+00:00"
     },
     "improve-codebase-architecture": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/improve-codebase-architecture",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:50.830093+00:00"
+      "synced_at": "2026-12-17T12:55:03.661489+00:00"
     },
     "prototype": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/prototype",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:51.263331+00:00"
+      "synced_at": "2026-12-17T12:55:04.259832+00:00"
     },
     "research": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/research",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:51.725697+00:00"
+      "synced_at": "2026-12-17T12:55:04.823225+00:00"
     },
     "sdd": {
       "repo": "liatrio-labs/spec-driven-workflow",
@@ -123,18 +123,18 @@
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/tdd",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:52.164710+00:00"
+      "synced_at": "2026-12-17T12:55:05.374295+00:00"
     },
     "teach": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/productivity/teach",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:52.601052+00:00"
+      "synced_at": "2026-12-17T12:55:05.930677+00:00"
     },
     "terraform-style-guide": {
       "repo": "hashicorp/agent-skills",
@@ -150,27 +150,27 @@
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/to-spec",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:53.038650+00:00"
+      "synced_at": "2026-12-17T12:55:06.581548+00:00"
     },
     "to-tickets": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/to-tickets",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:53.486524+00:00"
+      "synced_at": "2026-12-17T12:55:07.156469+00:00"
     },
     "wayfinder": {
       "repo": "mattpocock/skills",
       "source_url": "https://github.com/mattpocock/skills",
       "path": "skills/engineering/wayfinder",
       "ref": null,
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "license": "MIT",
-      "synced_at": "2026-12-16T17:06:53.941119+00:00"
+      "synced_at": "2026-12-17T12:55:07.702707+00:00"
     }
   }
 }
