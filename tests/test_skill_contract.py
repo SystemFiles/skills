@@ -31,6 +31,7 @@ EXPECTED_SKILLS = {
     "pr-feedback-qa",
     "research_codebase",
     "resume",
+    "review-plan",
     "sdd-qa",
     "sykesdev-design-system",
     "sync-upstream",
