@@ -31,6 +31,7 @@ Each skill is a directory under `skills/<name>/` containing a `SKILL.md` (plus a
 | `useful-mr-descriptions` | Write PR/MR descriptions as a TLDR blockquote, then Why, then What changed; honors repo templates and cuts what CI already shows. |
 | `visual-explain` | Interactive local HTML explanation of a diff/branch/PR (Background, Intuition, Code walkthrough, Quiz). Adapted from sighup/claude-workflow `cw-explain`. |
 | `write-adr` | Record, draft, supersede, or review an architecture decision record under `docs/adr/`. |
+| `write-plan` | Write an implementation plan as a Markdown file for agents under `docs/plans/`, paired with a self-contained HTML diagram for humans under `docs/diagrams/`. Ships a plan template. |
 | `write-better` | Plain, jargon-free writing for anything a human reads: PRs, issues, tickets. |
 | `zed` | Open the active jj workspace (not the root checkout) in the Zed IDE. |
 

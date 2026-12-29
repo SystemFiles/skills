@@ -38,6 +38,7 @@ EXPECTED_SKILLS = {
     "useful-mr-descriptions",
     "visual-explain",
     "write-better",
+    "write-plan",
 }
 
 FRONTMATTER_RE = re.compile(r"^---\n(.*?)\n---\n", re.DOTALL)
